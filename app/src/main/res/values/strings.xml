@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GitHub Auth Demo</string>
+    <string name="titulo_login">Firebase Authentication</string>
+    <string name="subtitulo_login">Inicio de sesion con GitHub</string>
+    <string name="btn_github">Iniciar sesion con GitHub</string>
+    <string name="btn_repositorios">Gestionar mis repositorios</string>
+    <string name="btn_cerrar_sesion">Cerrar sesion</string>
+    <string name="email_no_disponible">Correo no disponible (privado en GitHub)</string>
+    <string name="desc_avatar">Foto de perfil de GitHub</string>
+    <string name="desc_crear">Crear repositorio</string>
+    <string name="titulo_repos">Mis repositorios</string>
+    <string name="hint_buscar">Buscar repositorio…</string>
+    <string name="sin_repos">No tienes repositorios todavía.\nPresiona + para crear el primero.</string>
+    <string name="sin_resultados">No se encontró ningún repositorio con ese nombre.</string>
+</resources>

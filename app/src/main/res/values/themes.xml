@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.GitHubAuthDemo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/github_dark</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="android:statusBarColor">@color/github_dark</item>
+    </style>
+
+</resources>
